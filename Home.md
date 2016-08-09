@@ -68,7 +68,8 @@ API
        /image
 
 参数：
-* *cat : "catSid"
+* album : "图集sid"
+* photo : "壁纸sid"
 
 返回：
 
@@ -126,15 +127,3 @@ API
         "status":0,
         "message":""
     }
-
-### photo列表\[GET\]\[REST\]
-
-       /photo/photo-list
-
-参数：
-* album : "图集sid"
-* photo : "壁纸sid"
-
-返回：
-
-    [{结构同壁纸列表}]
