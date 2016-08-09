@@ -22,7 +22,6 @@ API
        [
               {
                      "title":"标题",
-                     "icon":"壁纸图标id",
                      "create_time":"创建时间，格式时间戳",
                      "sid":"",
                      "cat":{
