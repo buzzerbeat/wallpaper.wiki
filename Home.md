@@ -9,7 +9,7 @@ API
 
 \*表示参数可选
 
-### 壁纸列表\[GET\]\[REST\]
+### 图集列表\[GET\]\[REST\]
        
        /albums
 
@@ -42,40 +42,8 @@ API
         },
     ]
 
-### fav壁纸列表\[GET\]\[REST\]\[Auth\]
 
-       /album/fav-list
-
-返回：
-
-    [
-        {
-            "title": "狗狗",
-            "create_time": 1469453847,
-            "sid": "f1_UNGzsle7",
-            "iconImg": null或同壁纸列表iconImg数据结构,
-            "cat": null或同壁纸列表cat数据结构
-        }
-    ]
-
-
-### fav壁纸\[POST\]\[Auth\]
-
-       /album/fav
-
-
-参数：
-* sid : "壁纸sid"
-
-返回：
-
-    {
-        "status":0,
-        "message":""
-    }
-
-
-### 类别列表\[GET\]\[REST\]
+### 分类列表\[GET\]\[REST\]
 
        /category
 
@@ -95,7 +63,7 @@ API
         }
     ]
 
-### 图片列表\[GET\]\[REST\]
+### 壁纸列表\[GET\]\[REST\]
 
        /image
 
@@ -123,20 +91,20 @@ API
         },
     ]
 
-### fav图片列表\[GET\]\[REST\]\[Auth\]
+### fav壁纸列表\[GET\]\[REST\]\[Auth\]
 
        /image/fav-list
 
 返回：
 
-    [{结构同图片列表}]
+    [{结构同壁纸列表}]
 
-### fav图片\[POST\]\[Auth\]
+### fav壁纸\[POST\]\[Auth\]
 
        /image/fav
 
 参数：
-* sid : "图片sid"
+* sid : "壁纸sid"
 
 返回：
 
@@ -145,12 +113,12 @@ API
         "message":""
     }
 
-### like图片\[POST\]\[Auth\]
+### like壁纸\[POST\]\[Auth\]
 
        /image/like
 
 参数：
-* sid : "图片sid"
+* sid : "壁纸sid"
 
 返回：
 
@@ -164,9 +132,9 @@ API
        /photo/photo-list
 
 参数：
-* album : "壁纸sid"
-* photo : "图片sid"
+* album : "图集sid"
+* photo : "壁纸sid"
 
 返回：
 
-    [{结构同图片列表}]
+    [{结构同壁纸列表}]
