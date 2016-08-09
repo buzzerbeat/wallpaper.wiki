@@ -14,8 +14,9 @@ API
        /albums
 
 参数：
-       \*cat=[id]
-       \*expand=images
+
+* *cat=[id]
+* *expand=images
 
 返回：
 
@@ -66,7 +67,7 @@ API
 
 
 参数：
-       sid="壁纸sid"
+* sid="壁纸sid"
 
 返回：
 
@@ -81,7 +82,7 @@ API
        /category
 
 参数：
-       \*expand=albums
+* *expand=albums
 
 返回：
 
@@ -101,7 +102,7 @@ API
        /image
 
 参数：
-       \*cat="catSid"
+* *cat="catSid"
 
 返回：
 
@@ -130,7 +131,7 @@ API
 
 返回：
 
-       [结构图片列表]
+       [结构同图片列表]
 
 ### fav图片\[POST\]\[REST\]\[Auth\]
 
@@ -138,7 +139,7 @@ API
 
 
 参数：
-       sid="图片sid"
+* sid="图片sid"
 
 返回：
 
@@ -151,9 +152,8 @@ API
 
        /image/like
 
-
 参数：
-       sid="图片sid"
+* sid="图片sid"
 
 返回：
 
@@ -161,3 +161,15 @@ API
               "status":0,
               "message":""
        }
+
+### photo列表\[GET\]\[REST\]
+
+       /photo/photo-list
+
+参数：
+* album="壁纸sid"
+* photo="图片sid"
+
+返回：
+
+       [结构同图片列表]
