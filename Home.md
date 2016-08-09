@@ -15,7 +15,6 @@ API
 
 参数：
 
-* *cat=[id]
 * *expand=images
 
 返回：
@@ -61,7 +60,7 @@ API
        ]
 
 
-### fav壁纸\[POST\]\[REST\]\[Auth\]
+### fav壁纸\[POST\]\[Auth\]
 
        /album/fav
 
@@ -131,9 +130,9 @@ API
 
 返回：
 
-       [结构同图片列表]
+       [{结构同图片列表}]
 
-### fav图片\[POST\]\[REST\]\[Auth\]
+### fav图片\[POST\]\[Auth\]
 
        /image/fav
 
@@ -148,7 +147,7 @@ API
               "message":""
        }
 
-### like图片\[POST\]\[REST\]\[Auth\]
+### like图片\[POST\]\[Auth\]
 
        /image/like
 
@@ -172,4 +171,4 @@ API
 
 返回：
 
-       [结构同图片列表]
+       [{结构同图片列表}]
