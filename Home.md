@@ -58,7 +58,7 @@ API
             "name": "cat名称",
             "keyword": "cat关键词",
             "albums":"如果包含expand=albums时存在"[
-                {结构同壁纸列表},
+                {结构同图集列表},
             ]
         }
     ]
@@ -87,7 +87,7 @@ API
                 "dotExt": ".png"
             },
             "album": [
-                {结构同壁纸列表},
+                {结构同图集列表},
             ]
         },
     ]
