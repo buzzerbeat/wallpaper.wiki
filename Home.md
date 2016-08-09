@@ -43,7 +43,7 @@ API
               },
        ]
 
-### fav列表\[GET\]\[REST\]\[Auth\]
+### fav壁纸列表\[GET\]\[REST\]\[Auth\]
 
        /album/fav-list
 
@@ -123,3 +123,41 @@ API
                      ]
               },
        ]
+
+### fav图片列表\[GET\]\[REST\]\[Auth\]
+
+       /image/fav-list
+
+返回：
+
+       [结构图片列表]
+
+### fav图片\[POST\]\[REST\]\[Auth\]
+
+       /image/fav
+
+
+参数：
+       sid="图片sid"
+
+返回：
+
+       {
+              "status":0,
+              "message":""
+       }
+
+### like图片\[POST\]\[REST\]\[Auth\]
+
+       /image/like
+
+
+参数：
+       sid="图片sid"
+
+返回：
+
+       {
+              "status":0,
+              "message":""
+       }
