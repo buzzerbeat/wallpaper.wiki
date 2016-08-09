@@ -114,6 +114,15 @@ API
         "message":""
     }
 
+### like壁纸列表\[GET\]\[REST\]\[Auth\]
+
+       /image/like-list
+
+返回：
+
+    [{结构同壁纸列表}]
+
+
 ### like壁纸\[POST\]\[Auth\]
 
        /image/like
