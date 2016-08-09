@@ -95,3 +95,31 @@ API
                      ]
               }
        ]
+
+### 图片列表\[GET\]\[REST\]
+
+       /image
+
+参数：
+       \*cat="catSid"
+
+返回：
+
+       [
+              {
+                     "sid": "",
+                     "image": {
+                            "width": 787,
+                            "height": 1396,
+                            "mime": "image/png",
+                            "md5": "f8d2c4e7adef8826dc1c6f80a881fa03",
+                            "size": 2216469,
+                            "dynamic": 0,
+                            "sid": "O4EcMknbIYw",
+                            "dotExt": ".png"
+                     },
+                     "album": [
+                            {结构同壁纸列表},
+                     ]
+              },
+       ]
