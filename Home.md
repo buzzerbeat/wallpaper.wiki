@@ -22,14 +22,76 @@ API
        [
               {
                      "title":"标题",
-                     "icon":"壁纸图标",
+                     "icon":"壁纸图标id",
                      "create_time":"创建时间，格式时间戳",
                      "sid":"",
                      "cat":{
                             "sid":"",
                             "name":"",
-                            "keyword":
-                     }
+                            "keyword":"cat关键词"
+                     },
+                     "iconImg":{
+                            "width":"图片宽",
+                            "height":"图片高",
+                            "mine":"图片mine类型",
+                            "md5":"",
+                            "size":"图片大小",
+                            "dynamic":"是否是动图",
+                            "sid":"",
+                            "dotExt":"图片后缀"
+                     },
+              },
+       ]
+
+### fav列表\[GET\]\[REST\]\[Auth\]
+
+       /album/fav-list
+
+返回：
+
+       [
+              {
+                     "title": "狗狗",
+                     "create_time": 1469453847,
+                     "sid": "f1_UNGzsle7",
+                     "iconImg": null或同壁纸列表iconImg数据结构,
+                     "cat": null或同壁纸列表cat数据结构
               }
        ]
 
+
+### fav壁纸\[POST\]\[REST\]\[Auth\]
+
+       /album/fav
+
+
+参数：
+       sid="壁纸sid"
+
+返回：
+
+       {
+              "status":0,
+              "message":""
+       }
+
+
+### 类别列表\[GET\]\[REST\]
+
+       /category
+
+参数：
+       \*expand=albums
+
+返回：
+
+       [
+              {
+                     "sid": "",
+                     "name": "cat名称",
+                     "keyword": "cat关键词",
+                     "albums":"如果包含expand=albums时存在"[
+                            {结构同壁纸列表},
+                     ]
+              }
+       ]
